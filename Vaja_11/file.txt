@@ -1,0 +1,21 @@
+uporabnik;email;rezultat;dosežen_dne;število_igranj
+Jole;jole@primer.si;12345;2022-11-30 08:00:01;7312
+Ana99;ana.novak@email.si;8500;2023-01-15 14:20:00;42
+Marko_Car;marko@ponudnik.net;;;
+ma2j;maj@ma2j.si;;;
+msa2j;maj@mas2j.si;;;
+LukaK;luka.k@email.si;4200;2023-03-02 19:10:44;87
+Eva_7;eva@email.si;9100;2024-02-11 09:01:10;134
+PeterX;peterx@primer.si;3000;2021-06-18 22:45:00;12
+NinaN;nina.n@email.si;7600;2023-09-05 16:33:21;256
+Tine88;tine88@mail.si;15000;2024-12-01 11:11:11;999
+SaraS;sara.s@ponudnik.net;6700;2022-08-09 07:59:59;64
+MihaM;miha@email.si;5100;2023-05-20 18:00:00;103
+UrbanU;urban@primer.si;;;
+KlaraK;klara.k@mail.si;8900;2024-01-01 00:00:01;321
+RokR;rok.r@email.si;2000;2020-10-10 10:10:10;5
+ZalaZ;zala@email.si;9800;2024-06-06 06:06:06;412
+JanJ;jan.j@ponudnik.net;4400;2022-02-22 22:22:22;77
+VidV;vid@email.si;6100;2023-11-30 13:37:00;188
+MajaM;maja@email.si;;;
+AlenA;alen.a@mail.si;7200;2023-07-14 15:45:30;94

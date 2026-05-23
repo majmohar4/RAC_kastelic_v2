@@ -1,0 +1,20 @@
+poskus 1 
+ Wed Feb 04 12:42:07 CET 2026
+
+                     pričakovano          dejanskih            odstopanje[%]
+-----------------------------------------------------------------------------------
+1. izvajanje         2962                 1574                 46.86
+2. izvajanje         2922                 1574                 46.13
+3. izvajanje         2980                 1574                 47.18
+4. izvajanje         2910                 1574                 45.91
+5. izvajanje         2963                 1574                 46.88
+6. izvajanje         2946                 1574                 46.57
+7. izvajanje         2795                 1574                 43.69
+8. izvajanje         2994                 1574                 47.43
+9. izvajanje         2998                 1574                 47.50
+10. izvajanje        2849                 1574                 44.75
+11. izvajanje        2584                 1574                 39.09
+12. izvajanje        2977                 1574                 47.13
+13. izvajanje        2817                 1574                 44.12
+14. izvajanje        2916                 1574                 46.02
+15. izvajanje        2966                 1574                 46.93

@@ -1,0 +1,198 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 20220289 (0x1348981)
+    Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=SI, ST=Slovenia, O=Vegova Lj, OU=Vegova Lj local Certificate Authority, CN=Vegova Lj Intermediate CA
+        Validity
+            Not Before: Mar 25 11:20:12 2026 GMT
+            Not After : Mar 25 11:20:12 2027 GMT
+        Subject: C=SI, L=Ljubljana, O=Vegova BCD, CN=maj.mohar.ct
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (4096 bit)
+                Modulus:
+                    00:b1:e0:4f:fa:2b:71:99:a0:e4:91:a2:57:75:94:
+                    4c:be:b4:7d:5d:2d:44:b0:17:5d:f1:51:6a:96:01:
+                    88:33:fa:8b:91:56:38:34:d0:fd:32:ff:5f:a8:cb:
+                    e3:b6:97:4d:71:71:e4:db:af:c3:86:d0:1f:f7:c6:
+                    e5:46:cf:dc:b5:b7:56:d2:8d:66:b9:f7:25:00:16:
+                    28:65:e7:99:e3:2a:35:bb:86:5f:6f:2c:e1:92:0a:
+                    0a:17:f2:88:fe:cf:17:0d:b3:73:29:b5:2c:fe:a6:
+                    be:2c:39:8c:c9:99:e4:72:b3:e7:8c:9c:ca:83:62:
+                    83:7f:cb:26:f6:86:1b:da:5b:4b:df:3c:06:63:b9:
+                    42:d6:1e:ae:f6:68:e2:32:52:39:cc:3b:5b:3f:d6:
+                    61:9f:2a:e8:36:fa:92:90:63:e2:d1:6a:5e:b0:68:
+                    e4:8c:73:72:e9:7c:57:d9:19:85:78:ea:88:01:3f:
+                    d4:5a:dc:28:80:a8:5b:2c:53:b1:2b:64:4d:7a:bc:
+                    d7:44:1c:b2:99:c3:20:70:fd:08:c9:61:8d:16:96:
+                    67:4c:c9:c3:8d:29:e2:d8:32:e1:d3:6e:87:fc:db:
+                    d9:83:ab:e3:80:d1:3b:cb:99:85:ae:7f:4f:94:49:
+                    f0:5e:f5:06:80:d9:b5:95:de:92:a9:b8:f3:59:1a:
+                    a0:9b:96:04:61:a5:3f:7a:cd:f0:f5:0e:58:9a:d2:
+                    ea:d8:bc:ff:77:91:37:d1:8c:15:62:cf:fd:9a:9f:
+                    6b:a8:79:f9:88:52:5f:5b:c9:38:e6:d5:ae:12:6d:
+                    9c:67:2d:a1:0b:a6:47:3e:35:a5:dd:bb:d8:43:56:
+                    55:f6:82:84:58:14:07:8c:20:50:88:ff:44:15:a4:
+                    ee:03:01:6c:ea:fe:11:25:a3:f2:1e:57:15:06:5c:
+                    6a:fc:d6:54:41:af:9d:6f:0d:60:4b:3d:f6:38:3c:
+                    db:83:5c:c0:12:a7:11:03:17:f8:f6:df:ab:7c:f7:
+                    92:88:5d:25:b2:ab:4d:37:16:af:40:f7:75:38:0f:
+                    08:7f:08:22:a1:7e:0e:a6:1d:20:97:bc:07:11:13:
+                    13:3c:d2:0d:1d:40:7a:75:66:94:0f:a2:2e:ae:ba:
+                    23:8b:fe:18:5c:6a:a6:6b:82:55:59:83:7b:13:ba:
+                    da:5c:72:80:ba:02:d8:37:9f:0a:03:e8:31:63:4d:
+                    c2:a6:78:0c:15:44:fa:77:39:19:6b:ab:22:6b:b5:
+                    71:57:9f:0e:89:26:df:cd:33:2f:d5:a2:7b:e0:87:
+                    fb:96:04:fd:d9:22:bf:58:f2:9e:f6:00:84:31:a4:
+                    a2:e8:17:41:79:35:36:7f:42:b9:e0:1b:e6:b0:a3:
+                    d6:f3:d7
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            Netscape Comment: 
+                Generated Certificate by php custom vegova script
+            X509v3 Subject Key Identifier: 
+                AD:5E:B9:FD:84:6D:AD:A1:95:F8:EB:13:42:DA:60:09:4A:22:76:EE
+            X509v3 Authority Key Identifier: 
+                keyid:D5:4F:31:D5:95:25:0E:21:78:86:FE:88:81:F1:2A:FD:A5:EE:C9:FB
+
+            X509v3 Subject Alternative Name: 
+                DNS:maj.mohar.ct, DNS:192.168.106.75, IP Address:192.168.106.75
+    Signature Algorithm: sha256WithRSAEncryption
+         a5:3f:ea:a6:9d:b5:00:d7:4e:c6:c1:7a:40:d1:29:03:55:0c:
+         a8:e2:51:f1:2f:00:2e:b5:de:7a:4e:e3:23:49:88:2e:ce:1f:
+         3d:57:c5:93:99:2d:f3:e6:e5:1e:67:8c:27:2f:26:e4:55:85:
+         d6:7a:cf:53:47:b3:94:ed:41:ae:c5:8b:ff:0c:90:e2:f8:68:
+         1c:a2:82:30:07:63:6a:c0:e8:95:b0:ed:d7:46:14:ea:12:74:
+         4d:13:e5:49:5e:df:9a:53:d1:57:9c:f2:b5:2c:3d:c1:8c:46:
+         98:e2:5a:3c:8c:5c:41:f0:7b:70:a0:4b:15:6f:8c:62:ac:95:
+         f0:94:65:0a:32:49:0d:52:ce:8d:f3:d1:6c:3a:d2:bd:d2:28:
+         54:a2:08:8c:b4:72:6f:68:c8:19:53:44:61:bd:16:af:1a:68:
+         1a:90:d7:84:2b:29:1b:9f:02:90:c9:21:9d:8f:e5:98:69:38:
+         5e:81:f7:b6:45:30:6e:78:8e:4b:eb:7c:be:10:ad:58:ae:18:
+         b3:25:9d:ae:1f:6d:07:1b:17:6a:9a:1c:53:ed:7c:cc:9a:e8:
+         97:00:0c:2c:83:9e:2b:e8:89:fe:01:6b:79:da:1a:f8:09:66:
+         7b:cc:94:38:9b:ec:ea:64:f7:47:fa:d0:72:e0:10:25:0c:87:
+         f6:6a:39:8a:42:a4:2b:be:21:7f:cf:ab:95:26:d6:c7:e2:a9:
+         41:d4:e5:66:b9:76:22:af:d0:bc:3a:69:01:76:09:e7:41:4a:
+         ba:1a:5c:52:2f:6e:fd:09:88:ae:08:bd:f4:a0:1e:fd:ff:bb:
+         d2:3f:d2:6c:06:db:86:d3:77:85:61:f4:39:89:18:17:59:da:
+         b9:9b:9e:b9:ff:fa:71:25:ba:a3:c5:d3:26:65:a7:a2:9e:6e:
+         66:b7:7d:e2:26:ff:b9:50:fe:34:38:8b:53:48:b6:7a:9e:55:
+         b0:56:0d:02:ca:a1:89:15:ca:8c:65:77:a7:39:e8:99:06:4d:
+         99:20:f9:71:f7:19:6b:2c:11:38:63:9c:be:3b:5b:d9:b3:a8:
+         d0:19:b4:57:cb:f1:72:b2:b8:38:48:ab:be:68:a4:0a:d3:11:
+         13:ee:ba:a0:8c:0f:30:9f:5d:8f:9f:62:5f:5f:98:1f:a4:ce:
+         d0:a2:e5:83:05:42:e0:22:3d:11:e8:13:c2:f4:a2:12:73:31:
+         a9:58:fc:0c:ca:11:eb:63:9f:9c:a3:93:23:36:b4:d4:67:89:
+         16:56:da:39:29:fd:3c:71:e3:4f:89:ea:3d:91:f8:0e:e5:7d:
+         7d:4a:24:81:b8:e1:e5:b8:d0:c6:db:73:19:59:77:ab:27:19:
+         f5:00:6d:e2:b0:22:4a:95
+-----BEGIN CERTIFICATE-----
+MIIGFDCCA/ygAwIBAgIEATSJgTANBgkqhkiG9w0BAQsFADCBiDELMAkGA1UEBhMC
+U0kxETAPBgNVBAgMCFNsb3ZlbmlhMRIwEAYDVQQKDAlWZWdvdmEgTGoxLjAsBgNV
+BAsMJVZlZ292YSBMaiBsb2NhbCBDZXJ0aWZpY2F0ZSBBdXRob3JpdHkxIjAgBgNV
+BAMMGVZlZ292YSBMaiBJbnRlcm1lZGlhdGUgQ0EwHhcNMjYwMzI1MTEyMDEyWhcN
+MjcwMzI1MTEyMDEyWjBNMQswCQYDVQQGEwJTSTESMBAGA1UEBwwJTGp1YmxqYW5h
+MRMwEQYDVQQKDApWZWdvdmEgQkNEMRUwEwYDVQQDDAxtYWoubW9oYXIuY3QwggIi
+MA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQCx4E/6K3GZoOSRold1lEy+tH1d
+LUSwF13xUWqWAYgz+ouRVjg00P0y/1+oy+O2l01xceTbr8OG0B/3xuVGz9y1t1bS
+jWa59yUAFihl55njKjW7hl9vLOGSCgoX8oj+zxcNs3MptSz+pr4sOYzJmeRys+eM
+nMqDYoN/yyb2hhvaW0vfPAZjuULWHq72aOIyUjnMO1s/1mGfKug2+pKQY+LRal6w
+aOSMc3LpfFfZGYV46ogBP9Ra3CiAqFssU7ErZE16vNdEHLKZwyBw/QjJYY0WlmdM
+ycONKeLYMuHTbof829mDq+OA0TvLmYWuf0+USfBe9QaA2bWV3pKpuPNZGqCblgRh
+pT96zfD1Dlia0urYvP93kTfRjBViz/2an2uoefmIUl9byTjm1a4SbZxnLaELpkc+
+NaXdu9hDVlX2goRYFAeMIFCI/0QVpO4DAWzq/hElo/IeVxUGXGr81lRBr51vDWBL
+PfY4PNuDXMASpxEDF/j236t895KIXSWyq003Fq9A93U4Dwh/CCKhfg6mHSCXvAcR
+ExM80g0dQHp1ZpQPoi6uuiOL/hhcaqZrglVZg3sTutpccoC6Atg3nwoD6DFjTcKm
+eAwVRPp3ORlrqyJrtXFXnw6JJt/NMy/Vonvgh/uWBP3ZIr9Y8p72AIQxpKLoF0F5
+NTZ/QrngG+awo9bz1wIDAQABo4G/MIG8MAkGA1UdEwQCMAAwQAYJYIZIAYb4QgEN
+BDMWMUdlbmVyYXRlZCBDZXJ0aWZpY2F0ZSBieSBwaHAgY3VzdG9tIHZlZ292YSBz
+Y3JpcHQwHQYDVR0OBBYEFK1euf2Eba2hlfjrE0LaYAlKInbuMB8GA1UdIwQYMBaA
+FNVPMdWVJQ4heIb+iIHxKv2l7sn7MC0GA1UdEQQmMCSCDG1hai5tb2hhci5jdIIO
+MTkyLjE2OC4xMDYuNzWHBMCoakswDQYJKoZIhvcNAQELBQADggIBAKU/6qadtQDX
+TsbBekDRKQNVDKjiUfEvAC613npO4yNJiC7OHz1XxZOZLfPm5R5njCcvJuRVhdZ6
+z1NHs5TtQa7Fi/8MkOL4aByigjAHY2rA6JWw7ddGFOoSdE0T5Ule35pT0Vec8rUs
+PcGMRpjiWjyMXEHwe3CgSxVvjGKslfCUZQoySQ1Szo3z0Ww60r3SKFSiCIy0cm9o
+yBlTRGG9Fq8aaBqQ14QrKRufApDJIZ2P5ZhpOF6B97ZFMG54jkvrfL4QrViuGLMl
+na4fbQcbF2qaHFPtfMya6JcADCyDnivoif4Ba3naGvgJZnvMlDib7Opk90f60HLg
+ECUMh/ZqOYpCpCu+IX/Pq5Um1sfiqUHU5Wa5diKv0Lw6aQF2CedBSroaXFIvbv0J
+iK4IvfSgHv3/u9I/0mwG24bTd4Vh9DmJGBdZ2rmbnrn/+nEluqPF0yZlp6Kebma3
+feIm/7lQ/jQ4i1NItnqeVbBWDQLKoYkVyoxld6c56JkGTZkg+XH3GWssEThjnL47
+W9mzqNAZtFfL8XKyuDhIq75opArTERPuuqCMDzCfXY+fYl9fmB+kztCi5YMFQuAi
+PRHoE8L0ohJzMalY/AzKEetjn5yjkyM2tNRniRZW2jkp/Txx40+J6j2R+A7lfX1K
+JIG44eW40MbbcxlZd6snGfUAbeKwIkqV
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIGBjCCA+6gAwIBAgICEAAwDQYJKoZIhvcNAQELBQAwgZoxCzAJBgNVBAYTAlNJ
+MREwDwYDVQQIDAhTbG92ZW5pYTESMBAGA1UEBwwJTGp1YmxqYW5hMRIwEAYDVQQK
+DAlWZWdvdmEgTGoxLjAsBgNVBAsMJVZlZ292YSBMaiBsb2NhbCBDZXJ0aWZpY2F0
+ZSBBdXRob3JpdHkxIDAeBgNVBAMMF1ZlZ292YSBMaiBsb2NhbCByb290IENBMB4X
+DTI0MDQwMjE2MTI1NVoXDTM0MDMzMTE2MTI1NVowgYgxCzAJBgNVBAYTAlNJMREw
+DwYDVQQIDAhTbG92ZW5pYTESMBAGA1UECgwJVmVnb3ZhIExqMS4wLAYDVQQLDCVW
+ZWdvdmEgTGogbG9jYWwgQ2VydGlmaWNhdGUgQXV0aG9yaXR5MSIwIAYDVQQDDBlW
+ZWdvdmEgTGogSW50ZXJtZWRpYXRlIENBMIICIjANBgkqhkiG9w0BAQEFAAOCAg8A
+MIICCgKCAgEAuO1a+61MiRbkl7/m6CM4V2g6SjMlBgwVc0z9wsLEukPcKxEFC0Fe
+S/JZ98pKLDYTgQwIzC/tUxBZ2Ewz5HpHqvIUQQjgCUmNTKvn4TwQ//0E4MqMuXKm
+RVJcr+zut3t+PIhUc/0agyZ4EyxwW00f2nXRTgoxPNOWlLK2fc1dHK+aAq9Tcp8L
+LCtpWDWM3CJ8k4UAioR2EJby5oeppD7bwM880+8leCTO7CIW1qKQ8bjGxMpkkRx9
+qcsrv2ufs++ik+okAZ2z73ActXGjj+FbSt2yJj+4qbVmO515C+wFeJipcPy7sgXj
+iXDVCkmvCxXe1JG89ClqNnZgv50HU6tMzTUXvfpPS5TPdy3p79ynOdInDngcP1xm
+1NTHKGy64T9+PjwCxFtxHS0SuWJhrNjOO1+8YLPX/6fa2C5UsdKAvrtBQoT+rps4
+ehsgwRsmN9lCNxInyPHzN43BzqGEEtPc8cDOiDSB2P02pHKruKnjuuTEMAaKnYZ9
+eUKWwcXHjAkehFSugF6l06Esb7CIT7pzy6TxepCc1JCbSXUigAmOcWFzS74pkKAo
+hq0X2a1yEhP+VgHIdmAyZ2pC95r+qQPzeo+aQU0BhIwFehfXjTNmVsRvHO8ViSdO
+/IGtlT/AvIYBXGezzrQgsVP7HcdVaSHUrUYhWRevXo/FIsNyC4fEABECAwEAAaNm
+MGQwHQYDVR0OBBYEFNVPMdWVJQ4heIb+iIHxKv2l7sn7MB8GA1UdIwQYMBaAFB3R
+YghaZnNODWjZFx6+bFBZn8DFMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYDVR0PAQH/
+BAQDAgGGMA0GCSqGSIb3DQEBCwUAA4ICAQAWmjKh2pKO/qEdgSWfBM5T3xUcsPkd
+xsV7caqnQdHdHoez0SBPwMWJ1zqAbwinbZPkDGX7PWx+QGZ7/1PjQVHMp+69JiqK
+/uX+lB2hPQHocuSaK+TggLBrURU4cy4i5/F0LmsL08rMFSDLIIJAPsmP06bQC6Ds
+uLNS6vk8zM6Nxmfsnj/ovthEFsxVC4PcpUy1xqbR/If6yRj5LEAWheVje0R+zoki
+1MJ1apN4bdyoxw4dg8Nx/ggGRuUSQ58L9czfgdyx74JTGMJ0/jCp9r5qgBnCKuUp
+ors1UIjVLut/GP64ablKKiyXG1/pCby5GHtQiGygLm4Cv+871EVK76UktJNbQw9G
+/EQzjipZ1lAPXwFBbMhqwcVxxBpHWnQx8I2/hc4cXw+fG7fbUsa9lFGCtOII8nbi
+xUTBgfjSScknDciWPbVgB3zS0aDY6q862Yt4mBZVTgiHy9XDA65J4aGWeVDsAYCV
+UQomtKZJXMrIdFOUU1ltahWw09XQSaK8W94z0fvmAUq3jM578faHEB1KQa+Uux/k
+KZG0NTH9J2SEgI1XNMtfhIJZ1JHxQL+biUkXXpTeMEjhyniEslW7lxokZoYoW2Db
+UFgkrq+v7h5UbnEi7wDYNNNWFX1sa2z8H81ND4g0uawMoy2PzlqWiAv/ObBQfqmz
+qFDdICuOX8qEuQ==
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIGJzCCBA+gAwIBAgIUTWpUI6tZ8Eodwg/EbouDsfohFjcwDQYJKoZIhvcNAQEL
+BQAwgZoxCzAJBgNVBAYTAlNJMREwDwYDVQQIDAhTbG92ZW5pYTESMBAGA1UEBwwJ
+TGp1YmxqYW5hMRIwEAYDVQQKDAlWZWdvdmEgTGoxLjAsBgNVBAsMJVZlZ292YSBM
+aiBsb2NhbCBDZXJ0aWZpY2F0ZSBBdXRob3JpdHkxIDAeBgNVBAMMF1ZlZ292YSBM
+aiBsb2NhbCByb290IENBMB4XDTI0MDQwMjE1NDY1OFoXDTQ0MDMyODE1NDY1OFow
+gZoxCzAJBgNVBAYTAlNJMREwDwYDVQQIDAhTbG92ZW5pYTESMBAGA1UEBwwJTGp1
+YmxqYW5hMRIwEAYDVQQKDAlWZWdvdmEgTGoxLjAsBgNVBAsMJVZlZ292YSBMaiBs
+b2NhbCBDZXJ0aWZpY2F0ZSBBdXRob3JpdHkxIDAeBgNVBAMMF1ZlZ292YSBMaiBs
+b2NhbCByb290IENBMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAqROE
+vXiXLUIMUjshcsF5aZdI35LtposzwdmG9Nvx21xlSWohZLToTQFLcGNFtJ3JEw4P
+uCJfRwl9jKZitv/aboL7myKElBYL3tOFJWsRgry8fKnLSVg0P1kB6HYcyHSBai0o
+wMOpvkAuNhfiJIX/kGRqGZqehK66AliiGyIV/0+T2je4MA5WdluA0fHKhpZsqeZw
+x52xRzYThgTM5UuGyZmvAu/rE6WpXAX1Ozx8hkB/iXIFFHHRpZ2A0X7qmjNAKxjw
+zhk/TkEahiDtJPRexGwqJSzQu+PbQe538gbAiA3j7y+ek9t9UERsJFJdoN8E5hWL
+MidTYuJum7QSEcgP/wI4+S3jN4sqsrJpWng/0OoZs6lWMgjvOMe6NaSSwc5KmPSN
+uJqhfUtMBu5llqkMvK0TmpBj7L9R2IsVXIcv3RMpHl/dnThuIiFfvgxuSzy3mFMd
+4I2yTayQXvPZ1HtLVYYo+qpMuA1NuBHFJH/TyEe71PBdRS6qKHx6C0Ht/nIzQe1T
+zj1R1Gu9prizHaL6c6jN+ndWdVR2HLG+RhMUAbJVuwF9o14wVlbP25heS32XW+zI
+oH4Ysz49GB8LL6m4D67DzfRZ12ISIgBlw0AFliho2FNwRbV4Q773EeQ1U9Kh1VAU
+ljxcwTnDgPxTYF5zqoNL+drar63R4aFZXguWyqsCAwEAAaNjMGEwHQYDVR0OBBYE
+FB3RYghaZnNODWjZFx6+bFBZn8DFMB8GA1UdIwQYMBaAFB3RYghaZnNODWjZFx6+
+bFBZn8DFMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgGGMA0GCSqGSIb3
+DQEBCwUAA4ICAQAasHCYTM3LrELb+A+8Ci6eMNF193P75xcPLmzoHrgmJQqxG2Y1
+1R+IxZs6MRIOpmy5PQCBjVbf7P7DL+yTgE72iX6xJGG8NDalXmn2YR+GSnZAVZ6I
+F9vtmvw3oGoR4Zs8glM8rBqeOVW9aDpN9DNSagfvwxbAfAQ4n9Pq4bC6XE5vydtM
+aDh7FPWEpcvBi0XXvm4ECJnEYzlnnQpXKgzw6SOxbjPIDqxLIJ4uM5XrNF/Sc9rp
+U7COyNvPjD6VzYiV9BlgnDC+Kd0SyRwy2CgE+rFdJO2mTInEzvRAFtqpLiuOCDRA
+TuyZgw4HD31/alvj7aGfi0wSaz0vqNfP+Y34vYN0uuN7SbtwPgHprY8Lm+Nl7V04
+pNcSuI06ar/Dkgj2fY8Bea3mAZvWr0/B9mV9UylBL1tuYcwdtro/8hZrN7LSw+/9
+xrkgzMsPPPs4ulJrbORyYxxoQlibZoPHLjyCBdGVeoIMOnofR9Gv9159TnqywjXV
+5zaJFaVCSEJW+6orMTC2Z96PsM3DcTRL9kUmZwQnb6SG4frT79uDarscRWz8kZpw
+5DfnespxQ83L4hhMo1EaFXojvaWHZI2d5XxbjOKWgeroz9E/pWEmeCf5Qz8ys195
+rhf/0Al3Q3bGYk4vs2m1srZzXz7cZAmqie8aHPK88QmFducIRvaKC+fYSQ==
+-----END CERTIFICATE-----
+

@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Naloga01
+comment0.text=\n\ Opis\:\ \n\ \n\ @author\ maj\n\ @version\ 11.\ 2.\ 26\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment1.text=\n\ Glavna\ metoda\ aplikacije\ -\ spisite\ komentar\ po\ svoji\ meri\n\ \n\ @param\ \ arg[0]\ \ -\ primer\ parametra\ glavne\ funkcije\ \n
+comment2.params=
+comment2.target=void\ test()
+numComments=3
